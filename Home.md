@@ -7,7 +7,7 @@ Using Django and practicing some (A)TDD thanks to great support from the [testin
   I can define metrics
   
 * As a user
-  I can enter measures for each metrics for a defined event
+  I can enter measures for each metrics for a given event
 
 * As a user
   I can display charts
